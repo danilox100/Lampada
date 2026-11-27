@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Permanent Marker", cursive;
+}
+
+header, main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color:rgb(177, 182, 184);
+    
+}
+
+.main-button {
+    width: 80px;
+    padding: 15px 4px;
+    border-radius: 20px;
+    border: none;
+    background-color:rgb(177, 182, 184);
+    font-size: 15px;
+    color: white;
+    border: 2px solid rgb(230, 226, 10);
+    
+}
